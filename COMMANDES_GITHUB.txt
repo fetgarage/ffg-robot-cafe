@@ -1,0 +1,57 @@
+═══════════════════════════════════════════════════════════════
+  COMMANDES POUR CRÉER ET PUSHER SUR GITHUB
+═══════════════════════════════════════════════════════════════
+
+1. CRÉER LE REPOSITORY SUR GITHUB
+   ───────────────────────────────────────────────────────────
+   - Allez sur: https://github.com/new
+   - Nom: ffg-robot-cafe (ou votre choix)
+   - Description: Plateforme de vente et location de machines robot café
+   - Visibilité: Public ou Private
+   - NE COCHEZ PAS "Add a README file"
+   - Cliquez sur "Create repository"
+
+2. CONNECTER LE REPOSITORY LOCAL
+   ───────────────────────────────────────────────────────────
+   Remplacez USERNAME par votre nom d'utilisateur GitHub:
+
+   git remote add origin https://github.com/USERNAME/ffg-robot-cafe.git
+
+   Vérifier:
+   git remote -v
+
+3. PUSHER VERS GITHUB
+   ───────────────────────────────────────────────────────────
+   git branch -M main
+   git push -u origin main
+
+4. VÉRIFICATION
+   ───────────────────────────────────────────────────────────
+   - Allez sur votre repository GitHub
+   - Vérifiez que tous les fichiers sont présents
+   - Le README.md devrait s'afficher automatiquement
+
+═══════════════════════════════════════════════════════════════
+  COMMANDES ALTERNATIVES (SSH)
+═══════════════════════════════════════════════════════════════
+
+Si vous utilisez SSH au lieu de HTTPS:
+
+   git remote add origin git@github.com:USERNAME/ffg-robot-cafe.git
+   git branch -M main
+   git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+  STATUT ACTUEL
+═══════════════════════════════════════════════════════════════
+
+✅ Git initialisé
+✅ 4 commits créés
+✅ Tous les fichiers prêts
+✅ Documentation complète
+✅ Scripts de setup créés
+
+Il ne reste plus qu'à créer le repository GitHub et pousser !
+
+═══════════════════════════════════════════════════════════════
+
